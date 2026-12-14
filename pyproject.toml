@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "captionlint-ko"
+version = "0.1.0"
+description = "Check mixed Korean and English subtitles before rendering"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["pysubs2>=1.9,<2", "wcwidth>=0.2.13,<1"]
+
+[project.scripts]
+captionlint-ko = "captionlint_ko:main"
+
+[tool.setuptools]
+py-modules = ["captionlint_ko"]
